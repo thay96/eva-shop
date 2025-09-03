@@ -1,0 +1,202 @@
+/* RESET GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo general */
+body {
+  font-family: Arial, sans-serif;
+  background-image: url('img/fondo.jpg');
+  background-position: center;
+  background-attachment: fixed;
+  color: #000;
+}
+
+
+/* Contenedor Central */
+.contenedor-central {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 20px 20px;
+  color: #fff;
+}
+
+.logo {
+  width: 180px;
+  height: auto;
+  margin-top: 10px;
+  transition: transform 0.4s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+/* Botón WhatsApp */
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  background-color: #25D366;
+  color: white;
+  padding: 7px 10px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold
+  font-size 16px;
+  margin-top: 25px;
+  transition: background-color 0.3s ease, transform 0.4s;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe5d;
+  transform: scale(1.10);
+}
+
+.icono-whatsapp {
+  width: 25px;
+  height: auto;
+  margin-right: 12px;
+}
+
+/* Sección de Productos */
+.productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 80px;
+  padding: 30px 0;
+}
+
+.producto {
+  background-color: rgb(252, 251, 252);
+  border-radius: 4px;
+  padding: 5px;
+  box-shadow: 0 0px 100px rgba(0, 0, 0, 0.958);
+  text-align: center;
+  width: 200px;
+  transition: transform 0.4s;
+}
+
+.producto:hover {
+  transform: scale(1.20);
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 1px;
+}
+
+.producto p {
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+/* Botón Ver Más */
+.btn-vermas-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn-vermas {
+  padding: 5px 7px;
+  font-size: 15px;
+  font-weight: bold;
+  background-color: #000000;
+  color: rgb(253, 251, 251);
+  border: none;
+  border-radius: 35px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-vermas:hover {
+  background-color: #1a1a1b;
+  transform: scale(1.02);
+}
+
+/* Beneficios */
+.beneficios {
+  padding: 10px 20px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  margin: 30px 0;
+  border-radius: 10px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.beneficios ul {
+  list-style: none;
+}
+
+.beneficios li {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+/* Redes sociales */
+.social {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.social a img {
+  width: 45px;
+  margin: 0 10px;
+  transition: transform 0.3s;
+  filter: invert(0);
+}
+
+.social a img:hover {
+  transform: scale(1.5);
+  filter: brightness(1.5);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+}
+
+/* Oculto */
+.oculto {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .producto {
+    width: 35%;
+  }
+}
+
+@media (max-width: 480px) {
+  .producto {
+    width: 100%;
+  }
+
+  .btn-whatsapp {
+    flex-direction: column;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .icono-whatsapp {
+    margin: 0 0 5px 0;
+  }
+}
+

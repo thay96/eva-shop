@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eva Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .producto.oculto {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor-central">
+    <!-- Hero Section -->
+    <header class="hero">
+      <img src="img/eva-logo.png" alt="Eva Shop Logo" class="logo" />
+      <h1>Luce única, luce Eva</h1>
+      <p>Viste con estilo y confianza todos los días</p>
+      <a href="https://wa.me/584123230893" class="btn-whatsapp" target="_blank">
+        <img src="img/whatsapp.png" alt="WhatsApp" class="icono-whatsapp" />
+        Escríbenos por WhatsApp
+      </a>
+    </header>
+
+    <!-- Productos -->
+    <section class="productos">
+      <!-- Productos visibles -->
+      <div class="producto">
+        <img src="img/vestido1.jpg" alt="Vestido casual rojo">
+        <p>Vestido casual rojo para toda ocasión</p>
+      </div>
+      <div class="producto">
+        <img src="img/vestido2.jpg" alt="Vestido rosa elegante">
+        <p>Vestido rosa elegante para eventos</p>
+      </div>
+      <div class="producto">
+        <img src="img/vestido3.jpg" alt="Vestido corto urbano">
+        <p>Blusa cort con estilo urbano</p>
+      </div>
+      <div class="producto">
+        <img src="img/vestido4.jpg" alt="Vestido floral veraniego">
+        <p>Vestido floral para el verano</p>
+      </div>
+      
+      <!-- Productos ocultos, pero en línea con los visibles -->
+      <div class="producto oculto">
+        <img src="img/vestido6.jpg" alt="Top Cuadrado Manga Larga">
+        <p>Top Cuadrado Manga Larga: Corte elegante, ideal para clima fresco</p>
+      </div>
+      <div class="producto oculto">
+        <img src="img/vestido7.jpg" alt="Top Mariposa">
+        <p>Top Mariposa: Coqueto, con tirantes tipo alas</p>
+      </div>
+      <div class="producto oculto">
+        <img src="img/vestido8.jpg" alt="Top Brisa">
+        <p>Top Brisa: Fresco como el viento</p>
+      </div>
+      <div class="producto oculto">
+        <img src="img/vestido9.jpg" alt="Top Nube">
+        <p>Top Nube: Suave y ligero como una nube</p>
+      </div>
+      <div class="producto oculto">
+        <img src="img/vestido10.jpg" alt="Jery Top">
+        <p>Jery Top: Urbano y moderno</p>
+      </div>
+      <div class="producto oculto">
+        <img src="img/vestido11.jpg" alt="Top Lira">
+        <p>Top Lira: Fresco, versátil y combina con todo</p>
+      </div>
+      <div class="producto oculto">
+        <img src="img/vestido12.jpg" alt="Vestido Lía">
+        <p>Vestido Lía: Perfecto para un día especial</p>
+      </div>
+      <div class="producto oculto">
+        <img src="img/vestido13.jpg" alt="Vestido Lía">
+        <p>Top Aura:
+Delicado y femenino, ideal para días soleados.</p>
+      </div>
+    </section>
+
+    <!-- Botón Ver Más -->
+    <div class="btn-vermas-container">
+      <button onclick="mostrarMasProductos()" class="btn-vermas">Ver más productos</button>
+    </div>
+
+    <!-- Beneficios -->
+    <section class="beneficios">
+      <ul>
+        <li>🚚 Envíos rápidos a toda Venezuela</li>
+        <li>🛒 Compra 100% segura</li>
+        <li>💬 Asesoría personalizada</li>
+      </ul>
+    </section>
+
+    <!-- Redes Sociales -->
+    <div class="social">
+      <a href="https://wa.me/584123230893" target="_blank"><img src="img/whatsapp.png" alt="WhatsApp" /></a>
+      <a href="https://www.instagram.com/evashop.vef?igsh=MXJzZXRzNWlvN29tOA%3D%3D&utm_source=qr" target="_blank"><img src="img/instagram.png" alt="Instagram" /></a>
+      <a href="https://www.tiktok.com/@evashop.vef?_t=ZS-8yA4DkNysH2&_r=1" target="_blank"><img src="img/tik-tok.png" alt="TikTok" /></a>
+    </div>
+
+    <footer>
+      <p>&copy; 2025 Eva Shop. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+
+  <!-- JS para mostrar más productos -->
+  <script>
+  function mostrarMasProductos() {
+    const productosOcultos = document.querySelectorAll(".producto.oculto");
+    const boton = document.querySelector(".btn-vermas");
+
+    productosOcultos.forEach(producto => {
+      producto.classList.remove("oculto"); // Muestra cada producto oculto
+    });
+
+    boton.style.display = "none"; // Oculta el botón
+  }
+</script>
+</body>
+</html>
